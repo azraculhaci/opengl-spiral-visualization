@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CGEngine_SpiralArt/CGEngine_SpiralArt.vcxproj" Id="0b82ebc6-fe4b-4943-80a1-49df1d543d13" />
+</Solution>
